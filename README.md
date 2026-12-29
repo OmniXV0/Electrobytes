@@ -1,6 +1,7 @@
 # **Electrobytes**
 
 Defend the Hexagon World from the Spike Invaders! You are the last stand against them, and you will use your electrobytes to fight to the very end! Anyways, what's your high score?
+
 Electrobytes is a 2D top-down arcade shooter independently developed using Unity and C#.
 
 ## **Technical Features**
