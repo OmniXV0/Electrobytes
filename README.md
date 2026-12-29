@@ -1,7 +1,9 @@
 # **Electrobytes**
+
 Electrobytes is a 2D top-down arcade shooter independently developed using Unity and C#.
 
 ## **Technical Features**
+
 - Object-oriented programming
 - Custom class inheritance
 - C# delegates
@@ -11,15 +13,19 @@ Electrobytes is a 2D top-down arcade shooter independently developed using Unity
 - Gameplay and UI implementation
 
 ## **Development Tools**
+
 - Unity
 - C#
 - Visual Studio
 
 ## **My Contributions**
+
 - Independently designed and programmed the game, including its gameplay mechanics, turret systems, input handling, and user interface.
 
 ## **Play the Game**
+
 - [Play on Newgrounds](https://www.newgrounds.com/portal/view/995791)
 
 ## **Download**
+
 - A Windows build is available under [Releases](https://github.com/OmniXV0/Electrobytes/releases/tag/v1.0.0).
